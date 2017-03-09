@@ -3,6 +3,8 @@ Listed are some simple examples demonstrating the language features available in
 
 _The language may change considerably as it is being developed, so these examples may not accurately reflect the syntax at present._
 
+These examples can also be found in [the examples directory](https://github.com/ehimen/jaslang/tree/master/examples/jaslang).
+
 ## Numbers, functions and operators
 ```
 sum(1, 3)                               // "4"
