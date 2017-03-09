@@ -1,4 +1,3 @@
-# Examples
 Listed are some simple examples demonstrating the language features available in Jaslang.
 
 _The language may change considerably as it is being developed, so these examples may not accurately reflect the syntax at present._
